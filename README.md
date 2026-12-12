@@ -1,226 +1,134 @@
-\# 🐱 Cats vs Dogs Image Classification
+# 🐱 Cats vs Dogs Image Classification
 
-
-
-\## 📌 Project Overview
+## 📌 Project Overview
 
 This Deep Learning project uses Convolutional Neural Networks (CNN) to classify images into two categories: Cats and Dogs.
 
+The project uses Data Augmentation to improve model generalization and classification performance. It also includes an interactive Streamlit web application for real-time image prediction.
 
+## 🎯 Project Objectives
 
-The project also uses Data Augmentation to improve model generalization and classification performance.
+- Build a CNN model for image classification.
+- Apply image preprocessing and data augmentation.
+- Train and compare two CNN models.
+- Evaluate model performance.
+- Develop and deploy an interactive Streamlit web application.
 
+## 📂 Dataset
 
+- **Dataset:** Cats vs Dogs
+- **Source:** TensorFlow Datasets
+- **Image Size:** 128 × 128
+- **Color Channels:** RGB
+- **Classes:** Cat and Dog
 
-\## 🎯 Project Objectives
+## 🛠️ Technologies Used
 
-\- Build a CNN model for image classification.
+- Python
+- TensorFlow
+- Keras
+- Convolutional Neural Networks (CNN)
+- TensorFlow Datasets
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Streamlit
+- Pillow
 
-\- Apply image preprocessing and data augmentation.
+## 🧠 Models Developed
 
-\- Evaluate and compare CNN models.
+### 1. Original CNN
 
-\- Develop an interactive Streamlit web application.
+- Three Convolutional layers
+- Max Pooling layers
+- Flatten layer
+- Dense layer
+- Dropout layer
+- Sigmoid output layer
 
+### 2. Improved CNN with Data Augmentation
 
+- CNN architecture with Data Augmentation
+- Random Horizontal Flip
+- Random Rotation
+- Random Zoom
+- Dropout for regularization
 
-\## 📂 Dataset
-
-\- Dataset: Cats vs Dogs
-
-\- Source: TensorFlow Datasets
-
-\- Image Size: 128 × 128
-
-\- Color Channels: RGB
-
-\- Classes: Cat and Dog
-
-
-
-\## 🛠️ Technologies Used
-
-\- Python
-
-\- TensorFlow
-
-\- Keras
-
-\- CNN
-
-\- TensorFlow Datasets
-
-\- NumPy
-
-\- Pandas
-
-\- Matplotlib
-
-\- Seaborn
-
-\- Scikit-learn
-
-\- Streamlit
-
-\- Pillow
-
-
-
-\## 🧠 Models Developed
-
-
-
-\### 1. Original CNN
-
-\- Three Convolutional layers
-
-\- Max Pooling layers
-
-\- Flatten layer
-
-\- Dense layer
-
-\- Dropout layer
-
-\- Sigmoid output layer
-
-
-
-\### 2. Improved CNN
-
-\- CNN architecture with Data Augmentation
-
-\- Random Horizontal Flip
-
-\- Random Rotation
-
-\- Random Zoom
-
-\- Dropout for regularization
-
-
-
-\## 📊 Model Performance
-
-
+## 📊 Model Performance
 
 | Model | Validation Accuracy | Validation Loss |
-
 |---|---:|---:|
-
 | Original CNN | 81.10% | 0.4364 |
-
 | Improved CNN | 82.67% | 0.3961 |
 
+The Improved CNN achieved 82.67% validation accuracy, outperforming the Original CNN.
 
+## ✨ Project Features
 
-The Improved CNN achieved better validation accuracy and lower validation loss.
+- Image preprocessing and resizing
+- CNN model training
+- Data Augmentation
+- Model evaluation
+- Accuracy and Loss visualization
+- Confusion Matrix
+- Classification Report
+- Original vs Improved CNN comparison
+- Single image prediction
+- Interactive Streamlit web application
+- Prediction confidence score
 
-
-
-\## ✨ Project Features
-
-\- Image preprocessing and resizing
-
-\- CNN model training
-
-\- Data Augmentation
-
-\- Model evaluation
-
-\- Accuracy and Loss visualization
-
-\- Confusion Matrix
-
-\- Classification Report
-
-\- Original vs Improved CNN comparison
-
-\- Single image prediction
-
-\- Interactive Streamlit web application
-
-\- Prediction confidence score
-
-
-
-\## 🚀 Streamlit Application
-
-
+## 🚀 Streamlit Application
 
 The application allows users to:
 
-1\. Upload a Cat or Dog image.
+1. Upload a Cat or Dog image.
+2. Get predictions using the Improved CNN model.
+3. View the predicted class and confidence score.
 
-2\. Get a prediction using the Improved CNN model.
+### 🌐 Live Demo
 
-3\. View the predicted class and confidence score.
+**[Click Here to Try Cats vs Dogs Classifier](PASTE_YOUR_STREAMLIT_APP_URL_HERE)**
 
-
-
-\### Run Locally
-
-
+### Run Locally
 
 Install dependencies:
 
-
-
 ```bash
-
 pip install -r requirements.txt
-
 ```
-
-
 
 Run the application:
 
-
-
 ```bash
-
 streamlit run app.py
-
 ```
 
-
-
-\## 📁 Project Structure
-
-
+## 📁 Project Structure
 
 ```text
-
 Cats-vs-Dogs-Image-Classification/
-
 │
-
 ├── app.py
-
-├── Cats\_vs\_Dogs\_Classification - Copy.ipynb
-
-├── deep\_learning\_model.keras
-
-├── improved\_cnn\_model.keras
-
+├── Cats_vs_Dogs_Classification - Copy.ipynb
+├── deep_learning_model.keras
+├── improved_cnn_model.keras
 ├── README.md
-
 └── requirements.txt
-
 ```
 
+## 💾 Saved Models
 
+- `deep_learning_model.keras` - Original CNN model
+- `improved_cnn_model.keras` - Improved CNN model with Data Augmentation
 
-\## 💾 Saved Models
+## 👩‍💻 Author
 
-\- `deep\_learning\_model.keras` - Original CNN model
+**Nikita Jadhav**
 
-\- `improved\_cnn\_model.keras` - Improved CNN model with Data Augmentation
+Machine Learning and Deep Learning Projects
 
+## 🔗 GitHub Repository
 
-
-\## 👩‍💻 Author
-
-Machine Learning and Deep Learning Project
-
+[ Cats vs Dogs Image Classification](https://github.com/nikitajadhav-01/Cats-vs-Dogs-Image-Classification)
